@@ -1,0 +1,3 @@
+PPC - Predict Paper Category
+PPO - Predict Paper Outcome
+STP - Summarize The Paper
