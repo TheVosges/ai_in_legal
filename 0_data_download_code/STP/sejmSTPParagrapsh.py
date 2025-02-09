@@ -27,7 +27,7 @@ def search_and_extract(folder_path):
   return results
 
 # Replace with your actual folder path and word
-folder_path = "datasets/STD/BAS/docx"
+folder_path = "../../datasets/STD/BAS/docx"
 
 results = search_and_extract(folder_path)
 results = dict(sorted(results.items(), key=lambda item: item[1]))
