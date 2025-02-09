@@ -5,7 +5,7 @@ from PyPDF2 import PdfReader
 
 app = Flask(__name__)
 
-model_path = 'F:/PRACA MAGISTERSKA/analysis/PCOP/results-gpt2-polish/checkpoint-4000'
+model_path = 'F:/PRACA MAGISTERSKA/analysis/PPC/results-gpt2-polish/checkpoint-4000'
 model = GPT2ForSequenceClassification.from_pretrained(model_path, num_labels=20, problem_type="multi_label_classification")
 tokenizer = GPT2Tokenizer.from_pretrained(model_path)
 

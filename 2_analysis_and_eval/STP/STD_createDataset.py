@@ -8,9 +8,9 @@ warnings.filterwarnings("ignore")
 
 # Config
 script_dir = os.path.dirname(__file__)
-pdf_dir = os.path.join(script_dir, "../../1_datasets/STD/input")
-docx_dir = os.path.join(script_dir, "../../1_datasets/STD/BAS/docx")
-output_folder = os.path.join(script_dir, "../../1_datasets/STD")
+pdf_dir = os.path.join(script_dir, "../../1_datasets/STP/input")
+docx_dir = os.path.join(script_dir, "../../1_datasets/STP/BAS/docx")
+output_folder = os.path.join(script_dir, "../../1_datasets/STP")
 
 
 

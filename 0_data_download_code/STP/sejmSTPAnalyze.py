@@ -17,7 +17,7 @@ def count_word_in_directory(directory, word):
             count += count_word_in_docx(file_path, word)
     return count
 
-directory_path = "../../1_datasets/STD/BAS/docx"
+directory_path = "../../1_datasets/STP/BAS/docx"
 word_to_search = "streszczenie"
 
 word_count = count_word_in_directory(directory_path, word_to_search)
