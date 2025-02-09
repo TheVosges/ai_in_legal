@@ -25,10 +25,9 @@ The study compares multiple LLMs, including:
 - **Encoder-Decoder models (for summarization):** T5, BART, PLBart
 
 ## Repository Structure
-- **/datasets/** - Processed legislative datasets used for training and evaluation.
-- **/models/** - Pre-trained and fine-tuned models.
-- **/scripts/** - Data preprocessing, model training, and evaluation scripts.
-- **/results/** - Experiment results and performance metrics.
+- **/0_data_download_code/** - Data acquisition scripts. 
+- **/1_datasets/** - Information of collected legislative datasets used for training and evaluation. To get the datasets itself please contact arkadiusz.brylkowski@gmail.com
+- **/2_analysis_and_eval/** - Data preprocessing, model training, and evaluation scripts.
 
 ## Citation
 If you use this dataset or research, please cite:
