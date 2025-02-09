@@ -26,7 +26,7 @@ The study compares multiple LLMs, including:
 
 ## Repository Structure
 - **/0_data_download_code/** - Data acquisition scripts. 
-- **/1_datasets/** - Information of collected legislative datasets used for training and evaluation. To get the datasets itself please contact arkadiusz.brylkowski@gmail.com
+- **/1_datasets/** - Information of collected legislative datasets used for training and evaluation. To get the datasets itself please contact authors.
 - **/2_analysis_and_eval/** - Data preprocessing, model training, and evaluation scripts.
 
 ## Citation
@@ -38,9 +38,3 @@ If you use this dataset or research, please cite:
   year={2025}
 }
 ```
-
-## Contact
-For questions or collaboration, please contact:
-- **Arkadiusz Brylkowski**: arkadiusz.brylkowski@gmail.com
-- **Jakub Klikowski**: jakub.klikowski@pwr.edu.pl
-
