@@ -4,9 +4,9 @@ import requests
 import time
 import json
 from bs4 import BeautifulSoup
-import sejm.mullvad as mullvad
+import mullvad as mullvad
 
-file_path = "../../sejm/results_final.xlsx"
+file_path = "../sejm/results10.xlsx"
 dest_path = "../../1_datasets/PPO2/"
 headers = {
         'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36'}

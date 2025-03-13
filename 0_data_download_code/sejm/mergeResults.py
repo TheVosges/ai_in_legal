@@ -1,7 +1,7 @@
 import pandas as pd
 from openpyxl import Workbook
 
-file_path = "table_data.xlsx"
+file_path = "table_data10.xlsx"
 
 try:
     wb = Workbook()
@@ -29,7 +29,7 @@ try:
                     ws.cell(row=row_index, column=4, value=row[3])
                     ws.cell(row=row_index, column=5, value=row[4])
                     row_index+=1
-        wb.save("merged.xlsx")
+        wb.save("merged10.xlsx")
 
 
 except FileNotFoundError:

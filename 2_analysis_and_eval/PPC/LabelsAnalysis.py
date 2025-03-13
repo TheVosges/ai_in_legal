@@ -7,12 +7,28 @@ from googletrans import Translator
 import asyncio
 
 script_dir = os.path.dirname(__file__)
+annotations_folder_2025 = os.path.join(script_dir, "../../1_datasets/PPC/2025")
 annotations_folder = os.path.join(script_dir, "../../1_datasets/PPC")
 annotations = {}
+annotations_2025 = {}
 translator = Translator()
+
+
+def merge_dicts(dict1, dict2):
+    duplicates = set(dict1.keys()) & set(dict2.keys())
+    if duplicates:
+        print(f"Warning: Duplicate keys found - {duplicates}")
+
+    merged_dict = {**dict1, **dict2}  # Merging with second dict overriding first if keys overlap
+    return merged_dict
 
 with open(annotations_folder + "/anns.json") as json_file:
     annotations = json.load(json_file)
+
+with open(annotations_folder_2025 + "/anns.json") as json_file:
+    annotations_2025 = json.load(json_file)
+
+annotations = merge_dicts(annotations, annotations_2025)
 
 all_labels = [label for sublist in annotations.values() for label in ast.literal_eval(sublist)]
 label_counts = Counter(all_labels)

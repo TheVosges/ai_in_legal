@@ -11,10 +11,10 @@ warnings.filterwarnings("ignore")
 
 # Config
 script_dir = os.path.dirname(__file__)
-dataset_folder_bez_popraw = os.path.join(script_dir, "../../datasets/POOP2/bez_poprawek")
-dataset_folder_z_popraw = os.path.join(script_dir, "../../datasets/POOP2/z_poprawkami")
-annotations_folder = os.path.join(script_dir, "../../datasets/POOP2")
-output_folder = os.path.join(script_dir, "../../datasets/POOP2")
+dataset_folder_bez_popraw = os.path.join(script_dir, "../../1_datasets/PPO2/bez_poprawek")
+dataset_folder_z_popraw = os.path.join(script_dir, "../../1_datasets/PPO2/z_poprawkami")
+annotations_folder = os.path.join(script_dir, "../../1_datasets/PPO2")
+output_folder = os.path.join(script_dir, "../../1_datasets/PPO2")
 output_csv = os.path.join(output_folder, "tokenized_data.csv")
 extracted_texts = []
 extracted_texts = []

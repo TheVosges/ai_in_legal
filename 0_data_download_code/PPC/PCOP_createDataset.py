@@ -15,9 +15,9 @@ warnings.filterwarnings("ignore")
 
 # Config
 script_dir = os.path.dirname(__file__)
-dataset_folder = os.path.join(script_dir, "../../datasets/PPC/data")
-annotations_folder = os.path.join(script_dir, "../../datasets/PPC")
-output_folder = os.path.join(script_dir, "../../datasets/PPC/top20")
+dataset_folder = os.path.join(script_dir, "../../1_datasets/PPC/2025/data")
+annotations_folder = os.path.join(script_dir, "../../1_datasets/PPC/2025")
+output_folder = os.path.join(script_dir, "../../1_datasets/PPC/2025/top20")
 output_csv = os.path.join(output_folder, "tokenized_data.csv")
 extracted_texts = []
 extracted_texts = []

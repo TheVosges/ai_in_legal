@@ -1,11 +1,11 @@
 import pandas as pd
 from openpyxl import Workbook
-import requests
-from bs4 import BeautifulSoup
-import time
-import mullvad
+# import requests
+# from bs4 import BeautifulSoup
+# import time
+# import mullvad
 
-file_path = "results_final.xlsx"
+file_path = "results10.xlsx"
 headers = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.217 Safari/537.36'}
 global_url = "https://www.sejm.gov.pl"
@@ -64,7 +64,7 @@ try:
                     url_final = f"https://www.sejm.gov.pl/sejm{kadencja}.nsf/opinieBAS.xsp?nr={id_druku}"
                     ws.cell(row=row_index, column=5, value=url_final)
                     row_index+=1
-                    wb.save("analizy.xlsx")
+                    wb.save("analizy10.xlsx")
 except FileNotFoundError:
     print(f"File {file_path} not found.")
 except Exception as e:

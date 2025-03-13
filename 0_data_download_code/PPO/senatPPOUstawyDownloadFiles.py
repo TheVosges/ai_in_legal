@@ -3,7 +3,7 @@ import os
 import requests
 import time
 
-file_path = "../../senat/table_data.xlsx"
+file_path = "../sejm/table_data10.xlsx"
 dest_path = "../../1_datasets/PPO/"
 headers = {
         'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36'}

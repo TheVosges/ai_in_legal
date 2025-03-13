@@ -3,9 +3,8 @@ from openpyxl import Workbook
 import requests
 from bs4 import BeautifulSoup
 import time
-import mullvad
 
-file_path = "merged.xlsx"
+file_path = "merged10.xlsx"
 headers = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.217 Safari/537.36'}
 global_url = "https://www.sejm.gov.pl"
@@ -87,7 +86,7 @@ try:
                         if link_do_druku_senatu != None:
                             ws.cell(row=row_index, column=6, value="https://www.sejm.gov.pl/" + str(link_do_druku_senatu))
                         row_index+=1
-                        wb.save("results.xlsx")
+                        wb.save("results10.xlsx")
 except FileNotFoundError:
     print(f"File {file_path} not found.")
 except Exception as e:

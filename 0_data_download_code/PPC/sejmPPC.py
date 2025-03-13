@@ -4,10 +4,10 @@ import requests
 import time
 import json
 from bs4 import BeautifulSoup
-import sejm.mullvad as mullvad
+import mullvad
 
-file_path = "../../sejmApi/przyjeteUstawyCategoires.xlsx"
-dest_path = "../../1_datasets/PPC/"
+file_path = "../sejmApi/przyjeteUstawyCategoires2025.xlsx"
+dest_path = "../../1_datasets/PPC/2025/"
 headers = {
         'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36'}
 
