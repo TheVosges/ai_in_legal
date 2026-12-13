@@ -26,5 +26,8 @@ The study compares multiple LLMs, including:
 
 ## Repository Structure
 - **/0_data_download_code/** - Data acquisition scripts. 
-- **/1_datasets/** - Information of collected legislative datasets used for training and evaluation. To get the datasets itself please contact authors.
+- **/1_datasets/** - Metadata and structure for the collected legislative datasets. Full datasets are publicly hosted on Kaggle:
+  - **PPC 2025** (*Predict Paper Category*): https://www.kaggle.com/datasets/vosges/ppc-2025
+  - **PPO 2025** (*Predict Paper Outcome*): https://www.kaggle.com/datasets/vosges/ppo-2025
+  - **STP 2025** (*Summarize The Paper*): https://www.kaggle.com/datasets/vosges/stp-2025
 - **/2_analysis_and_eval/** - Data preprocessing, model training, and evaluation scripts.
